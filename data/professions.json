@@ -1,0 +1,43 @@
+{
+  "institution_id": "bps",
+  "data_period": "Seleksi CPNS 2026 — perlu verifikasi dokumen final",
+  "source_policy": {
+    "primary": "SSCASN BKN",
+    "supporting": ["Pengumuman resmi instansi", "Peraturan jabatan fungsional"],
+    "verbatim_policy": "Keterangan resmi ditampilkan sesuai redaksi sumber. Jangan membuat atau mengira-ngira teks SSCASN.",
+    "gameplay_policy": "Misi simulasi ditulis terpisah dan tidak diklaim sebagai uraian tugas resmi."
+  },
+  "professions": [
+    {
+      "id": "bps-statistisi-ahli-pertama",
+      "name": "Statistisi Ahli Pertama",
+      "status": "listed_pending_source_verification",
+      "formation_count": null,
+      "education": [],
+      "placement": [],
+      "sscasn_job_description": null,
+      "official_source_url": null,
+      "source_verified": false,
+      "gameplay_concept": [
+        "Pengenalan kebutuhan data dan perencanaan kegiatan statistik",
+        "Simulasi pengumpulan dan pemeriksaan data",
+        "Simulasi pengolahan dan analisis data",
+        "Penyajian hasil statistik"
+      ],
+      "notes": "Konsep gameplay awal, bukan kutipan atau pengganti uraian tugas resmi SSCASN."
+    },
+    {
+      "id": "bps-pranata-komputer-ahli-pertama",
+      "name": "Pranata Komputer Ahli Pertama",
+      "status": "listed_pending_source_verification",
+      "formation_count": null,
+      "education": [],
+      "placement": [],
+      "sscasn_job_description": null,
+      "official_source_url": null,
+      "source_verified": false,
+      "gameplay_concept": [],
+      "notes": "Lengkapi setelah keterangan SSCASN dan pengumuman resmi diverifikasi."
+    }
+  ]
+}
