@@ -1,0 +1,31 @@
+{
+  "project": "ASNVERSE",
+  "version": "0.1.0",
+  "status": "early-access",
+  "institutions": [
+    {
+      "id": "bps",
+      "name": "Badan Pusat Statistik",
+      "short_name": "BPS",
+      "status": "active",
+      "world_order": 1,
+      "profession_ids": ["bps-statistisi-ahli-pertama", "bps-pranata-komputer-ahli-pertama"]
+    },
+    {
+      "id": "kemenhut",
+      "name": "Kementerian Kehutanan",
+      "short_name": "Kemenhut",
+      "status": "planned",
+      "world_order": 2,
+      "profession_ids": []
+    },
+    {
+      "id": "kemenimipas",
+      "name": "Kementerian Imigrasi dan Pemasyarakatan",
+      "short_name": "Kemenimipas",
+      "status": "planned",
+      "world_order": 3,
+      "profession_ids": []
+    }
+  ]
+}

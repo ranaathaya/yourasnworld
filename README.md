@@ -29,16 +29,14 @@ The first world is **Badan Pusat Statistik (BPS)**. Other institutions are inten
 ## Repository structure
 
 ```text
-yourasnworld/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-├── data/
-│   ├── institutions.json
-│   └── professions.json
-└── README.md
+index.html
+game.html
+style.css
+main.js
+professions.json
+institutions.json
+README.md
+.nojekyll
 ```
 
 ## Run locally
